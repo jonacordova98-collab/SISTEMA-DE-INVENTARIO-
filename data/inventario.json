@@ -1,0 +1,14 @@
+[
+    {
+        "codigo": "P001",
+        "nombre": "Mouse inalámbrico",
+        "cantidad": 12,
+        "precio": 15
+    },
+    {
+        "codigo": "P002",
+        "nombre": "Teclado USB",
+        "cantidad": 3,
+        "precio": 25
+    }
+]
