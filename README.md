@@ -1,4 +1,4 @@
-# Sistema de Inventario
+# Sistema de Gestión de Inventario
 
 Sistema de consola desarrollado en Python para registrar y controlar productos.
 
@@ -32,7 +32,13 @@ python inventario.py
 - Funciones para organizar el programa.
 - Manejo básico de errores y persistencia con JSON.
 
-## Entregables
+## Proyecto integrador
+
+- [Documento del proyecto](PROYECTO_INTEGRADOR.md)
+- [Cronograma de ocho semanas](PLAN_OCHO_SEMANAS.md)
+- [Estructura de la presentación final](PRESENTACION_FINAL.md)
+
+## Entregables técnicos
 
 - [Código del programa](inventario.py)
 - [Diagramas de flujo](diagramas/flujo_sistema.md)
