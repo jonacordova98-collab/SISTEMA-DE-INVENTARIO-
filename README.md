@@ -32,6 +32,13 @@ python inventario.py
 - Funciones para organizar el programa.
 - Manejo básico de errores y persistencia con JSON.
 
+## Entregables
+
+- [Código del programa](inventario.py)
+- [Diagramas de flujo](diagramas/flujo_sistema.md)
+- [Guion del video explicativo](guiones/video_explicativo.md)
+- [Guion del video demostrativo](guiones/video_demostrativo.md)
+
 ## Datos de prueba
 
 El archivo `data/inventario.json` contiene productos iniciales. Puedes modificarlo o eliminarlo para comenzar con un inventario vacío.
